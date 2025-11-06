@@ -1,0 +1,164 @@
+/* Layout */
+#root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.page {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.header {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  color: #8b8b8b;
+}
+
+.controls {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Add form */
+.add-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  color: inherit;
+}
+
+.input::placeholder {
+  color: #9a9a9a;
+}
+
+.btn {
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.08);
+  padding: 0.6rem 1rem;
+  color: inherit;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #646cff, #7c3aed);
+  border: none;
+}
+
+.btn.danger {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  border: none;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.16);
+  background: rgba(255,255,255,0.06);
+}
+
+.chip.active {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 1px #7c3aed;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+}
+
+.task-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+}
+
+.task-main {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.task-title {
+  font-size: 1rem;
+}
+
+.task-title.done {
+  text-decoration: line-through;
+  color: #9a9a9a;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+  color: inherit;
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Feedback */
+.alert.error {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255,0,0,0.35);
+  background: rgba(255,0,0,0.12);
+}
+
+.loader {
+  opacity: 0.9;
+}
+
+.empty {
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px dashed rgba(255,255,255,0.2);
+  color: #9a9a9a;
+  text-align: center;
+}
+
+/* Responsive */
+@media (min-width: 640px) {
+  .title { font-size: 2.25rem; }
+}
